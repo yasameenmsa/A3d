@@ -1,0 +1,34 @@
+{"ts":"2026-07-29T18:57:14.435Z","cmd":"goto","args":"http://localhost:3000/en/anatomy","origin":"http://localhost:3000/en/anatomy","durationMs":2158,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T18:57:29.871Z","cmd":"goto","args":"http://localhost:3000","origin":"http://localhost:3000/","durationMs":1614,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:35:40.865Z","cmd":"goto","args":"http://localhost:3000/en/anatomy","origin":"http://localhost:3000/en/anatomy","durationMs":5031,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:36:02.694Z","cmd":"console","args":"","origin":"about:blank","durationMs":24,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:36:03.203Z","cmd":"network","args":"","origin":"about:blank","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:36:14.352Z","cmd":"goto","args":"http://localhost:3000/en/anatomy","origin":"http://localhost:3000/en/anatomy","durationMs":5634,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:36:14.831Z","cmd":"console","args":"--errors","origin":"http://localhost:3000/en/anatomy","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:36:32.022Z","cmd":"network","args":"","origin":"about:blank","durationMs":8,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:36:32.212Z","cmd":"snapshot","args":"-i -a -o /tmp/qa-anatomy.png","origin":"about:blank","durationMs":173,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:36:46.957Z","cmd":"goto","args":"http://localhost:3000/en/anatomy","origin":"http://localhost:3000/en/anatomy","durationMs":2425,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:37:08.189Z","cmd":"console","args":"","origin":"about:blank","durationMs":29,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:37:08.972Z","cmd":"snapshot","args":"-i","origin":"about:blank","durationMs":327,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:37:31.699Z","cmd":"goto","args":"http://localhost:3000/en/anatomy","origin":"http://localhost:3000/en/anatomy","durationMs":5077,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:37:39.195Z","cmd":"console","args":"","origin":"http://localhost:3000/en/anatomy","durationMs":28,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:37:50.371Z","cmd":"network","args":"","origin":"about:blank","durationMs":10,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:37:51.774Z","cmd":"text","args":"","origin":"about:blank","durationMs":39,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:38:16.102Z","cmd":"goto","args":"http://localhost:3000/en/anatomy","origin":"http://localhost:3000/en/anatomy","durationMs":4577,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:38:25.518Z","cmd":"console","args":"","origin":"http://localhost:3000/en/anatomy","durationMs":15,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:38:46.819Z","cmd":"network","args":"","origin":"about:blank","durationMs":28,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:39:16.352Z","cmd":"js","args":"JSON.stringify(performance.getEntriesByType('resource').filter(e => e.responseStatus >= 400).map(e => ({name: e.name, status: e.responseStatus})))","origin":"about:blank","durationMs":61,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:39:18.912Z","cmd":"snapshot","args":"-i","origin":"about:blank","durationMs":233,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:39:21.861Z","cmd":"screenshot","args":"/tmp/qa-anatomy-page.png","origin":"about:blank","durationMs":669,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:39:53.010Z","cmd":"goto","args":"http://localhost:3000/en/anatomy","origin":"http://localhost:3000/en/anatomy","durationMs":4970,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:40:07.505Z","cmd":"js","args":"JSON.stringify({title: document.title, bodyLen: document.body?.innerText?.length, hasCanvas: !!document.querySelector(\"canvas\")})","origin":"http://localhost:3000/en/anatomy","durationMs":4955,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:40:33.069Z","cmd":"goto","args":"http://localhost:3000/en/anatomy","origin":"http://localhost:3000/en/anatomy","durationMs":4555,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:40:50.271Z","cmd":"console","args":"--errors","origin":"about:blank","durationMs":23,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:40:52.592Z","cmd":"network","args":"","origin":"about:blank","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:40:54.923Z","cmd":"js","args":"JSON.stringify(performance.getEntriesByType(\"resource\").filter(e => e.responseStatus >= 400 || e.responseStatus === undefined).map(e => ({name: e.name, status: e.responseStatus, duration: e.duration})…","origin":"about:blank","durationMs":7,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:40:58.003Z","cmd":"screenshot","args":"/tmp/qa-anatomy-full.png","origin":"about:blank","durationMs":748,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:41:14.513Z","cmd":"goto","args":"http://localhost:3000/en/anatomy","origin":"http://localhost:3000/en/anatomy","durationMs":2573,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:41:31.395Z","cmd":"js","args":"(async () => {\n  // Wait a bit for all resources to load\n  await new Promise(r => setTimeout(r, 3000));\n  const resources = performance.getEntriesByType('resource');\n  const failedResources = resource…","origin":"about:blank","durationMs":19,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:41:48.245Z","cmd":"goto","args":"http://localhost:3000/en/anatomy","origin":"http://localhost:3000/en/anatomy","durationMs":4868,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:42:05.922Z","cmd":"console","args":"","origin":"about:blank","durationMs":7,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-29T19:42:30.925Z","cmd":"goto","args":"http://localhost:3000/en/anatomy","origin":"http://localhost:3000/en/anatomy","durationMs":4791,"status":"ok","hasCookies":false,"mode":"launched"}
